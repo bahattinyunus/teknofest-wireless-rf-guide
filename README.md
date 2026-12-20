@@ -1,3 +1,93 @@
+<!-- TEKNOFEST-README-HEADER: v1 -->
+<a id="ust"></a>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./docs/assets/banner-light.svg" />
+  <img alt="HABERLEŞME MİMARI: Kablosuz Haberleşme ve RF Sistem Rehberi banner" src="./docs/assets/banner-dark.svg" width="100%" />
+</picture>
+
+<h1>HABERLEŞME MİMARI: Kablosuz Haberleşme ve RF Sistem Rehberi</h1>
+
+<p><strong>TEKNOFEST 2026 için geliştirilen açık mühendislik projesi.</strong></p>
+
+<p>
+  <img src="https://img.shields.io/badge/TEKNOFEST-2026-E30A17?style=for-the-badge&logo=rocket&logoColor=white" alt="TEKNOFEST 2026" />
+  <img src="https://img.shields.io/badge/README-TECHNICAL-0B192C?style=for-the-badge" alt="Technical README" />
+  <a href="https://github.com/bahattinyunus/teknofest-wireless-rf-guide/commits/main"><img src="https://img.shields.io/github/last-commit/bahattinyunus/teknofest-wireless-rf-guide?style=for-the-badge&color=06B6D4&label=SON%20COMMIT" alt="Son commit" /></a>
+</p>
+
+<p>
+  <a href="#proje-ozeti"><strong>Özet</strong></a> •
+  <a href="#mimari-ve-teknik-kapsam"><strong>Mimari</strong></a> •
+  <a href="#dogrulama-ve-metrikler"><strong>Metrikler</strong></a> •
+  <a href="#kurulum-ve-calistirma"><strong>Kurulum</strong></a> •
+  <a href="#guvenli-kullanim"><strong>Güvenlik</strong></a>
+</p>
+
+</div>
+
+---
+
+<a id="proje-ozeti"></a>
+## Proje Özeti
+
+> [!IMPORTANT]
+> **Yarışma bağlamı:** TEKNOFEST 2026
+> **Depo:** [`bahattinyunus/teknofest-wireless-rf-guide`](https://github.com/bahattinyunus/teknofest-wireless-rf-guide)
+> **Kapsam:** Bu README, teknik hakemin ilk incelemesinde projenin amacı, çalıştırılabilirliği ve doğrulama durumunu hızlıca değerlendirebilmesi için standardize edilmiştir.
+
+Bugünün dünyasında veri, modern savunma ve sivil sistemlerin can damarıdır. Ancak bu damarlar; karıştırma (jamming), gürültü (noise) ve fiziksel engellerle sürekli tehdit altındadır. **HABERLEŞME MİMARI**, bu tehditlere karşı sadece bir "radyo vericisi" değil, **kendi kendine kar.
+
+> **Kaynak içerik:** Aşağıdaki özgün dokümantasyon, proje ayrıntılarının asıl kaynağıdır. Bu üst bölüm yalnızca ortak TEKNOFEST sunum standardını sağlar; proje metrikleri ve iddiaları mevcut içerikteki kanıtlarla birlikte değerlendirilmelidir.
+
+<a id="mimari-ve-teknik-kapsam"></a>
+## Mimari ve Teknik Kapsam
+
+Bu depodaki modüller, çalışma akışları ve sistem sınırları için aşağıdaki özgün README bölümlerine bakın. Yeni teknik iddialar eklenmemiş; proje sahibinin mevcut dokümantasyonu korunmuştur.
+
+```mermaid
+flowchart LR
+    A[Veri / Sensör / Girdi] --> B[İşleme ve Karar Katmanı]
+    B --> C[Çıktı / Kontrol / Görselleştirme]
+    C --> D[Loglama ve Doğrulama]
+    D -. geri besleme .-> B
+    classDef input fill:#0B192C,stroke:#06B6D4,color:#F8FAFC
+    classDef core fill:#1E293B,stroke:#E30A17,color:#F8FAFC
+    classDef output fill:#0F172A,stroke:#10B981,color:#F8FAFC
+    class A input
+    class B core
+    class C,D output
+```
+
+<a id="dogrulama-ve-metrikler"></a>
+## Doğrulama ve Metrikler
+
+> [!NOTE]
+> Metrik değerleri, test koşulları veya saha sonuçları bu otomatik üst bölümde uydurulmamıştır. Projeye özgü ölçümler aşağıdaki özgün dokümantasyonda mevcutsa oradan alınmalıdır; yoksa gerçek test sonuçlarıyla güncellenmelidir.
+
+| Kontrol alanı | Beklenen kanıt | Durum |
+| :--- | :--- | :---: |
+| Kurulum | Bağımlılıklar ve çalıştırma komutu | README aşağıda |
+| Test / simülasyon | Tekrarlanabilir test veya demo adımı | Projeye göre |
+| Performans | Donanım, veri seti ve ölçüm yöntemiyle birlikte metrik | Projeye göre |
+| Güvenilirlik | Hata senaryosu, log ve geri kazanım davranışı | Projeye göre |
+
+<a id="kurulum-ve-calistirma"></a>
+## Kurulum ve Çalıştırma
+
+Projenin gerçek kurulum, kullanım ve test komutları özgün README içeriğinde aşağıda korunmuştur. Donanım veya hareketli aktüatör içeren projelerde ilk denemeleri simülasyon, kuru çalışma veya güvenli test düzeneğinde yapın.
+
+<a id="guvenli-kullanim"></a>
+## Güvenli Kullanım
+
+> [!WARNING]
+> Uçuş, roket, sualtı, otonom araç, yüksek gerilim, tıbbi veya siber güvenlik bağlamındaki bileşenleri yalnızca yetkili ekip, uygun test ortamı ve ilgili mevzuata uygun prosedürlerle çalıştırın. Gerçek sistemde denemeden önce simülasyon/kuru çalışma ve geri dönüş planı kullanın.
+
+---
+
 <!-- TEKNOFEST-REPOSITORY-NAME:START -->
 > **Canonical repository:** `teknofest-kablosuz-haberlesme-haber-kalkan`
 <!-- TEKNOFEST-REPOSITORY-NAME:END -->
@@ -15,7 +105,7 @@
 ![License](https://img.shields.io/badge/Lisans-MIT-green.svg)
 
 > **HABERLEŞME MİMARI**, bir İT Mimarı'nın bakış açısıyla kablosuz ağlar, veri linkleri ve kesintisiz iletişim altyapıları üzerine kurgulanan kapsamlı bir ekosistemdir.
-> 
+>
 > *“Haberleşmeyi sadece bir bağlantı değil, bir mimari eser olarak görüyoruz.”*
 
 ---
@@ -145,7 +235,7 @@ Aşağıda haberleşme ekosistemine yön veren başlıca yarışmalar ve projemi
 
 ### 1. DARPA Spectrum Collaboration Challenge (SC2)
 **Kapsam:** Statik spektrum tahsisi algısını yıkan, telsiz ağlarının aynı spektrumu otonom olarak paylaştığı ve birbirlerini engellemeden (Collaborative Intelligent Radio Networks - CIRN) haberleştiği dünyanın en büyük RF şampiyonasıdır. Testler, 128 adet Ettus USRP X310 SDR barındıran devasa "Colosseum" emülatöründe gerçekleştirilmiştir.
-**Projeye Katılabilecek Entegrasyon Noktaları (Teknofest Düzeyi):** 
+**Projeye Katılabilecek Entegrasyon Noktaları (Teknofest Düzeyi):**
 *   **Dynamic Spectrum Sharing (DSS):** Ortamdaki gürültüyü spektrum sensörü (sensing) ile algılayıp, kural-tabanlı veya Q-Learning gibi Reinforcement Learning ajanlarıyla aktif jammer'lardan kaçınan otonom frekans atlamalı (Autonomous FHSS) mimariler geliştirmek.
 *   **Frame Error Prediction:** Karşı düğümün hata oranını önceden kestirerek modülasyon tipini (örn: QPSK'den daha düşük veri oranlı BPSK veya CSS'ye) hatasız pakedin ulaşması garanti olana dek dinamik düşürmek.
 *   **Açık Kaynak Kod Referansı:** [amahdeej/sc2-frame-error](https://github.com/amahdeej/sc2-frame-error) - RF çakışmalarını tahmin eden nöral ağ eğitim setleri.
@@ -192,7 +282,7 @@ Analizler sonucunda "HABERLEŞME MİMARI" projesinin evrileceği vizyon:
 3.  **Level 3 (AI-Native PHY):** Sinyal kalitesine göre modülasyonu AI ile tahmin eden ve spektrumu otonom tarayan "Cognitive Radio" katmanı.
 4.  **Level 4 (Architect Level):** Çoklu topolojilerin (Star + Mesh) ve hibrit protokollerin tek bir merkezi Mimar (Architect) tarafından yönetildiği kesintisiz eko-sistem.
 
-> **💡 Stratejik Sonuç (Architect's Note):** 
+> **💡 Stratejik Sonuç (Architect's Note):**
 > *Klasik donanım yarışmacıları frekansı değiştirir; şampiyonlar ise frekansın ne zaman tıkanacağını tahmin eder.* Rakipler genellikle sadece SDR veya transreceiver modüllerinin donanımsal yetenekleri üzerinden strateji kurar. Bizim ana hedefimiz; Fiziksel Katmanı (PHY), Yapay Zeka destekli hata düzeltme ve Akıllı Otonom Yönlendirme algoritmalarıyla donatarak bir "Haberleşme Zekası" yaratmaktır.
 
 ---
@@ -228,10 +318,10 @@ $ python scripts/signal_coverage_sim.py --size 800 --freq 433
 --- Signal Coverage Simulation (800x800 meters) ---
 Freq: 433.0 MHz, Ptx: 14.0 dBm, n: 2.5
 --------------------------------------------------
-🟢 🟢 🟢 🟢 🟢 🟢 🟢 🟢 🟢 
-🟢 🟢 🟢 🟢 🟢 🟡 🔴 🔴 🔴 
-🟢 🟢 🟡 🟡 🔴 🔴 💀 💀 💀 
-🟢 🟡 🔴 🔴 💀 💀 💀 💀 💀 
+🟢 🟢 🟢 🟢 🟢 🟢 🟢 🟢 🟢
+🟢 🟢 🟢 🟢 🟢 🟡 🔴 🔴 🔴
+🟢 🟢 🟡 🟡 🔴 🔴 💀 💀 💀
+🟢 🟡 🔴 🔴 💀 💀 💀 💀 💀
 ```
 
 > [!TIP]
